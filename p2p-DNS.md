@@ -6,3 +6,4 @@ All of them try to use p2p network to provide decentralized service. However, al
 
 Actually, current WWW is already decentralized. Each website is serving by themselves. We need decentralize DNS service so that each host can be identified easily.
 
+[KadNode](https://github.com/mwarning/KadNode) is a good founding project to use DHT network to provide p2p DNS resolve. But because it only has resolv function, so as to miss authorized server function.
